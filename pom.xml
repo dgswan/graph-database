@@ -15,7 +15,7 @@
 	<version>0.0.1-SNAPSHOT</version>
 
 	<properties>
-		<neo4j.version>3.5.8</neo4j.version>
+		<neo4j.version>5.26.21</neo4j.version>
 		<neo4j.bolt.version>3.5.8</neo4j.bolt.version>
 		<liquigraph.version>3.1.0</liquigraph.version>
 	</properties>
